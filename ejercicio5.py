@@ -26,5 +26,3 @@ for persona in equipo:
     total = calcular_total_horas(horas_semanales)
     tipo_jornada = clasificar_jornada(total)
     print(f"{nombre:<15} | {total:^12} | {tipo_jornada:^18}")
-
-print("=" * 55)
